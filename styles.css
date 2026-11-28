@@ -27,7 +27,7 @@ body {
   min-height: 100vh;
 }
 
-header, main, footer, .lang-divider {
+header, main, footer {
   max-width: 720px;
   margin: 0 auto;
   padding-left: 2rem;
@@ -52,9 +52,6 @@ h1 { font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 800; line-height: 1.15; m
 
 .links { margin-top: 1.25rem; display: flex; gap: 1.25rem; flex-wrap: wrap; font-size: 15px; }
 
-.lang-divider { padding-top: 2rem; display: flex; align-items: center; gap: 1rem; }
-.lang-divider::before, .lang-divider::after { content: ''; flex: 1; height: 1px; background: var(--border); }
-.lang-label { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
 
 main { padding-top: 2rem; padding-bottom: 3rem; }
 
@@ -124,6 +121,6 @@ footer {
 }
 
 @media (max-width: 600px) {
-  header, main, footer, .lang-divider { padding-left: 1rem; padding-right: 1rem; }
+  header, main, footer { padding-left: 1rem; padding-right: 1rem; }
   section { padding: 1rem 1.1rem; }
 }
